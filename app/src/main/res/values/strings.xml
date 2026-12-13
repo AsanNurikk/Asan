@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ASAN VPN</string>
+    <string name="vpn_notification_channel_name">ASAN VPN Tunnel</string>
+    <string name="vpn_notification_channel_desc">Shows active ASAN VPN connection status and speed</string>
+    <string name="vpn_notification_connected">Connected • %1$s</string>
+    <string name="vpn_notification_connecting">Connecting to %1$s…</string>
+    <string name="vpn_notification_disconnect">Disconnect</string>
+</resources>

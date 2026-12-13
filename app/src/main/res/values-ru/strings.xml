@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ASAN VPN</string>
+    <string name="vpn_notification_channel_name">Туннель ASAN VPN</string>
+    <string name="vpn_notification_channel_desc">Показывает статус активного подключения ASAN VPN</string>
+    <string name="vpn_notification_connected">Подключено • %1$s</string>
+    <string name="vpn_notification_connecting">Подключение к %1$s…</string>
+    <string name="vpn_notification_disconnect">Отключить</string>
+</resources>

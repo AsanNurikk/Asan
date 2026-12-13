@@ -1,0 +1,6 @@
+{
+  "name": "ASAN VPN",
+  "description": "Minimalist dark VPN app with free global servers, unlimited traffic, real-time speed telemetry, and English, Kazakh, and Russian language support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
